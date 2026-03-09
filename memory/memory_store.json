@@ -1,0 +1,13 @@
+[
+  {
+    "id": "8294f118-b64f-4b9b-9f44-4de46c0a3480",
+    "timestamp": "2026-03-09T01:02:17.792251+00:00",
+    "author": "qa",
+    "category": "api",
+    "lesson": "Validate all query params.",
+    "context": "",
+    "active": false,
+    "rolled_back_by": "supervisor",
+    "rolled_back_at": "2026-03-09T01:02:17.793108+00:00"
+  }
+]

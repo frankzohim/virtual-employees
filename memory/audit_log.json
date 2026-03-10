@@ -12,5 +12,33 @@
     "role": "supervisor",
     "entry_id": "8294f118-b64f-4b9b-9f44-4de46c0a3480",
     "detail": "Rolled back: 'Validate all query params.'"
+  },
+  {
+    "timestamp": "2026-03-10T00:16:02.527718+00:00",
+    "action": "WRITE",
+    "role": "supervisor",
+    "entry_id": "25e5d1c6-0751-4c03-b86b-bafd60d4b9cb",
+    "detail": "category=testing | 'Always use unittest for Python agent modules.'"
+  },
+  {
+    "timestamp": "2026-03-10T00:16:02.528844+00:00",
+    "action": "WRITE",
+    "role": "qa",
+    "entry_id": "5da61665-e5c7-407c-bd11-661450ea6ad7",
+    "detail": "category=memory | 'Only supervisor and QA can write to memory.'"
+  },
+  {
+    "timestamp": "2026-03-10T00:16:02.529399+00:00",
+    "action": "WRITE_DENIED",
+    "role": "developer",
+    "entry_id": null,
+    "detail": "Attempted to write: 'This should be blocked.'"
+  },
+  {
+    "timestamp": "2026-03-10T00:16:02.530174+00:00",
+    "action": "READ",
+    "role": "developer",
+    "entry_id": null,
+    "detail": "category=testing | 1 entries returned"
   }
 ]

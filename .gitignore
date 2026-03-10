@@ -1,0 +1,24 @@
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Generated at runtime - each developer generates their own
+context_packs/
+
+# Runtime data files - not source code
+memory/memory_store.json
+memory/audit_log.json
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

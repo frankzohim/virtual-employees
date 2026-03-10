@@ -9,5 +9,23 @@
     "active": false,
     "rolled_back_by": "supervisor",
     "rolled_back_at": "2026-03-09T01:02:17.793108+00:00"
+  },
+  {
+    "id": "25e5d1c6-0751-4c03-b86b-bafd60d4b9cb",
+    "timestamp": "2026-03-10T00:16:02.526781+00:00",
+    "author": "supervisor",
+    "category": "testing",
+    "lesson": "Always use unittest for Python agent modules.",
+    "context": "Sprint 1 setup",
+    "active": true
+  },
+  {
+    "id": "5da61665-e5c7-407c-bd11-661450ea6ad7",
+    "timestamp": "2026-03-10T00:16:02.528299+00:00",
+    "author": "qa",
+    "category": "memory",
+    "lesson": "Only supervisor and QA can write to memory.",
+    "context": "Gated memory design decision",
+    "active": true
   }
 ]
